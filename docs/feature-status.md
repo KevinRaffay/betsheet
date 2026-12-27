@@ -20,6 +20,7 @@ of the four `CLAUDE.md` trims was spent undoing exactly that growth.
 
 | feature | state | notes |
 | --- | --- | --- |
+| Sonnet 5.6 model option (D456) | merged | PR [#457](https://github.com/KevinRaffay/betsheet/pull/457), branch `d456-sonnet-5-6`. `claude-sonnet-5-6` is selectable for LLM card generation and labelled `Sonnet 5.6` in P/L and card views. Default model unchanged. |
 | Opus 5.6 model option (D454) | merged | PR [#455](https://github.com/KevinRaffay/betsheet/pull/455), branch `claude/opus-5-6-support-7f8f36`. `claude-opus-5-6` is selectable for LLM card generation and labelled `Opus 5.6` in P/L and card views. Default model unchanged. Needs 30-day data retention on the Anthropic organization. |
 | Sonnet 5.5 model option (D448) | in progress | Branch `claude/sonnet-5-5-llm-api-3fe0a9`. `claude-sonnet-5-5` is selectable for LLM card generation and labelled `Sonnet 5.5` in P/L and card views. Default model unchanged. |
 | Unpriced pool bases from chart history (D446) | merged | PR [#447](https://github.com/KevinRaffay/betsheet/pull/447), branch `d446-unpriced-pool-bases`. A pool the menu names with no price (Churchill's identical-looking 50c and $3 Pick 3s) now bets at the highest base that track has charted for it on earlier days, labelled `base from past charts`, so it is always a legal ticket, sometimes a costlier one. Santa Anita's `($3 -15% takeout)` prices are read, and "Leg 2 of ..." mentions are no longer mistaken for pool starts. Unbuyable fallbacks go from 7 to 1. See DELIVERABLES D446. |
