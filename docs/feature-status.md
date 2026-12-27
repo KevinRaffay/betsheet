@@ -20,6 +20,7 @@ of the four `CLAUDE.md` trims was spent undoing exactly that growth.
 
 | feature | state | notes |
 | --- | --- | --- |
+| 20c default superfecta base (D458) | merged | PR [#459](https://github.com/KevinRaffay/betsheet/pull/459), branch `d458-superfecta-default-20c`. The assumed superfecta minimum is 20c when the race's menu prints no price; a printed 10c still wins. |
 | Sonnet 5.6 model option (D456) | merged | PR [#457](https://github.com/KevinRaffay/betsheet/pull/457), branch `d456-sonnet-5-6`. `claude-sonnet-5-6` is selectable for LLM card generation and labelled `Sonnet 5.6` in P/L and card views. Default model unchanged. |
 | Opus 5.6 model option (D454) | merged | PR [#455](https://github.com/KevinRaffay/betsheet/pull/455), branch `claude/opus-5-6-support-7f8f36`. `claude-opus-5-6` is selectable for LLM card generation and labelled `Opus 5.6` in P/L and card views. Default model unchanged. Needs 30-day data retention on the Anthropic organization. |
 | Sonnet 5.5 model option (D448) | in progress | Branch `claude/sonnet-5-5-llm-api-3fe0a9`. `claude-sonnet-5-5` is selectable for LLM card generation and labelled `Sonnet 5.5` in P/L and card views. Default model unchanged. |
