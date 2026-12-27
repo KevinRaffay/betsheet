@@ -28,6 +28,7 @@ export const KNOWN_MODELS = [
   { id: 'claude-opus-5-6', label: 'Opus 5.6' },
   { id: 'claude-opus-5-5', label: 'Opus 5.5' },
   { id: 'claude-opus-5', label: 'Opus 5' },
+  { id: 'claude-sonnet-5-6', label: 'Sonnet 5.6' },
   { id: 'claude-sonnet-5-5', label: 'Sonnet 5.5' },
   { id: 'claude-sonnet-5', label: 'Sonnet 5' },
   // Retired 2026-09-05 by user decision - a product choice about which models
@@ -93,8 +94,8 @@ function buildMessages(user, prefill) {
  * `PROMPT_TEMPLATE_VERSION` are computed over exactly the same string as
  * before and prompt comparability across the corpus holds. Every
  * selectable model clears the minimum cacheable prefix (512 tokens on Opus
- * 5, 5.5 and 5.6, Sonnet 5.5 and Fable 5.1, 1024 on Sonnet 5; SYSTEM_PROMPT
- * alone is ~2,200)
+ * 5, 5.5 and 5.6, Sonnet 5.5 and 5.6 and Fable 5.1, 1024 on Sonnet 5;
+ * SYSTEM_PROMPT alone is ~2,200)
  * - the retired Haiku 4.5's 4,096 minimum would NOT have, silently.
  *
  * The default 5-minute TTL is the right one: the dominant traffic shape is
