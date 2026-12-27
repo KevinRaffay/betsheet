@@ -5,8 +5,10 @@
 export const BET = {
   // Track wager-menu minimums, cents, used when a race's own menu is silent.
   minimums: {
+    // superfecta is 20c, not the common 10c, by user decision (D458): it is
+    // the ASSUMED base only. A menu that prints 10c still reads as 10c.
     win: 200, place: 200, exacta: 100, quinella: 200, trifecta: 50,
-    superfecta: 10, daily_double: 200, pick3: 50, parlay: 200,
+    superfecta: 20, daily_double: 200, pick3: 50, parlay: 200,
     // D436: our own WPS-parlay construct, priced like the win parlay.
     parlay_place: 200, parlay_show: 200,
     // D442: fallbacks for a menu that names Pick 4 / Pick 5 without printing

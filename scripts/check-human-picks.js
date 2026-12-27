@@ -370,6 +370,9 @@ try {
       JSON.stringify(parseWagerMenu(DMR)));
     check('an unnamed bet type still falls back to BET.minimums',
       parseWagerMenu('0.20 Trifecta').exacta === 100 && !wagerMenuOffered('0.20 Trifecta').has('exacta'));
+    check('D458: an unprinted superfecta base is assumed at 20c, and a printed 10c still wins',
+      parseWagerMenu(null).superfecta === 20 && parseWagerMenu('0.20 Trifecta').superfecta === 20
+      && parseWagerMenu('Superfecta (.10)').superfecta === 10);
 
     // End to end: the exact ticket the live generation was refused on, against
     // the exact menu that race printed.
